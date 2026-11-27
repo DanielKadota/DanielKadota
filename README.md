@@ -1,75 +1,91 @@
+⚡ DANIEL KADOTA
 
-👨‍💻 Daniel Kadota
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:6A00F5,100:00E5FF&height=180&section=header&text=DANIEL%20KADOTA&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=FRONT-END%20DEVELOPER&descAlignY=60&descSize=14" width="100%"/><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=HTML+%7C+CSS+%7C+JavaScript;Creating+modern+web+interfaces;Always+learning+and+building" /></div>---
 
-Desenvolvedor Front-end
+👨‍💻 Sobre mim
 
-Desenvolvo interfaces web com foco em organização, responsividade e experiência do usuário.
+Sou desenvolvedor Front-End em formação, focado na criação de interfaces web modernas, responsivas e funcionais.
 
-""GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/DanielKadota)
-""LinkedIn" (https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)" (https://www.linkedin.com/in/daniel-kadota-2566a9261/)
+Atualmente desenvolvo projetos pessoais, aprimoro meus conhecimentos em desenvolvimento web e inicio minha trajetória como freelancer.
 
----
-
-📌 Navegação
-
-- "Sobre mim" (#-sobre-mim)
-- "Tecnologias" (#-tecnologias)
-- "Projetos pessoais" (#-projetos-pessoais)
-- "Projetos comerciais" (#-projetos-comerciais)
-- "Estudos" (#-estudos)
-- "Contato" (#-contato)
+- 💻 Foco em desenvolvimento Front-End.
+- 🚀 Desenvolvendo projetos pessoais.
+- 🤝 Iniciando trabalhos como freelancer.
+- 🎯 Em busca de uma oportunidade profissional.
+- 📚 Sempre aprimorando minhas habilidades.
 
 ---
 
-👤 Sobre mim
+🛠️ Tecnologias e conhecimentos
 
-Sou estudante de desenvolvimento Front-end e estou aprimorando minhas habilidades na criação de sites e aplicações web.
+<div align="center"><img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode&theme=dark"/></div>HTML
 
-Atualmente, meu foco é desenvolver projetos práticos, melhorar minha lógica de programação e construir um portfólio profissional.
+- HTML5
+- HTML semântico
+- Estruturação de páginas
 
-🛠️ Tecnologias
+CSS
 
-"HTML5" (https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-"CSS3" (https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-"JavaScript" (https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+- Estilização de interfaces
+- Flexbox
+- CSS Grid
+- Responsividade
 
-💻 Projetos pessoais
+JavaScript
 
-Projetos desenvolvidos para praticar e aprimorar minhas habilidades.
+- Lógica de programação
+- Manipulação do DOM
+- Event Listeners
+- Arrays e objetos
+- Interatividade com elementos e formulários
 
-Projeto| Descrição| Repositório
-Job Tracker| Projeto pessoal em desenvolvimento| "Acessar" (https://github.com/DanielKadota/Job-Tracker)
-Lista de Tarefas| Aplicação de lista de tarefas| "Acessar" (https://github.com/DanielKadota/Lista_De_Tarefas)
-App de Comida| Projeto de interface web| "Acessar" (https://github.com/DanielKadota/app-de-comida)
-FAQ Accordion| Componente de perguntas frequentes| "Acessar" (https://github.com/DanielKadota/FAQ-accordion)
+Ferramentas
 
-🏢 Projetos comerciais
+- Git
+- GitHub
+- Visual Studio Code
 
-Modelos de sites que pretendo desenvolver para demonstrar soluções para pequenos negócios.
+---
 
-- Açaiteria: cardápio, preços e contato pelo WhatsApp.
-- Restaurante: apresentação, cardápio e informações do estabelecimento.
-- Marmoraria: serviços, galeria de trabalhos e solicitação de orçamento.
-- Loja de roupas: catálogo de produtos e atendimento pelo WhatsApp.
+🚀 Projetos
+
+💻 Projetos Pessoais
+
+Projetos desenvolvidos para praticar e aprimorar meus conhecimentos.
+
+- Job Tracker
+- Lista de Tarefas
+- FAQ Accordion
+- Seção de Cartões
+- App de Comida
+- Depoimentos
+
+🏢 Projetos Institucionais
+
+Espaço destinado a projetos desenvolvidos para empresas, clientes e instituições.
+
+Novos projetos serão adicionados conforme forem desenvolvidos e autorizados para divulgação.
+
+---
 
 📚 Estudos
 
-Atualmente, estou focado em:
-
-- HTML semântico.
-- CSS e responsividade.
+- Aprimoramento em HTML5 e CSS3.
 - JavaScript e manipulação do DOM.
-- Eventos e interações.
-- Formulários e validações.
-- Organização e boas práticas de código.
-
-📬 Contato
-
-- GitHub: "DanielKadota" (https://github.com/DanielKadota)
-- LinkedIn: "Meu perfil" (https://www.linkedin.com/in/daniel-kadota-2566a9261/)
+- Construção de layouts responsivos.
+- Desenvolvimento de interfaces interativas.
+- Organização e versionamento de projetos.
 
 ---
 
-<p align="center">
-  <i>Construindo, aprendendo e evoluindo a cada projeto.</i>
-</p>
+📬 Contato
+
+<div align="center"><a href="https://github.com/DanielKadota">
+<img src="https://img.shields.io/badge/GitHub-050505?style=for-the-badge&logo=github&logoColor=00E5FF"/>
+</a></div>---
+
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:6A00F5,100:00E5FF&height=100&section=footer"/>BUILD • CREATE • EVOLVE
+
+<sub>Transformando ideias em experiências digitais.</sub>
+
+</div>
